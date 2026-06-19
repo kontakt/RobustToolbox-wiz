@@ -457,7 +457,7 @@ namespace Robust.Shared.Maths
             if (c != 0)
             {
                 if (max == rgb.R)
-                    h = (rgb.G - rgb.B) / c;
+                    h = (rgb.G - rgb.B) / c % 6.0f;
                 else if (max == rgb.G)
                     h = (rgb.B - rgb.R) / c + 2.0f;
                 else if (max == rgb.B)
